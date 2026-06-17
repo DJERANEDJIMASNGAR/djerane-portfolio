@@ -1,0 +1,38 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "jYrl7IUoVJCFsm4mwnUvT"
+uri = "file://artifacts/portfolio/src/assets/projects/project-1.png"
+type = "image"
+title = "Cybersecurity analytics dashboard"
+
+[[generated]]
+id = "xHd-n-rTDvmZveQzU0HAL"
+uri = "file://artifacts/portfolio/src/assets/projects/project-2.png"
+type = "image"
+title = "Mobile banking app UI"
+
+[[generated]]
+id = "1GTnXDsRozCEDSHJAnX_c"
+uri = "file://artifacts/portfolio/src/assets/projects/project-3.png"
+type = "image"
+title = "Code editor terminal"
+
+[[generated]]
+id = "CiqXZlqJVVKZZBmw8ut5m"
+uri = "file://artifacts/portfolio/src/assets/projects/project-4.png"
+type = "image"
+title = "E-commerce web platform"
+
+[[generated]]
+id = "EtO39t8vXRG0RxjZrdkSj"
+uri = "file://artifacts/portfolio/src/assets/projects/project-5.png"
+type = "image"
+title = "IoT control panel"
+
+[[generated]]
+id = "y_9--3jfJBHNN8UA4tTKa"
+uri = "file://artifacts/portfolio/src/assets/projects/project-6.png"
+type = "image"
+title = "AI machine learning tool"
